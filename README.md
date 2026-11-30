@@ -38,13 +38,11 @@ Fall into the Death Zone to trigger the lose screen.
 - **Space:** Jump.
 
 ## Photos
-<img width="750" height="587" alt="Screenshot (361)" src="https://github.com/user-attachments/assets/8824febd-fada-49a9-b0b1-ff1507cbc373" />
-
+<img width="727" height="631" alt="Screenshot (424)" src="https://github.com/user-attachments/assets/80a7f819-a00c-46a6-9022-905445468803" />
 ## Built With
-
 - Godot Engine
 - GDScript
 ## Gameplay test
-(https://ahmedalaa999.itch.io/mousecatcher)
+https://ahmedalaa999.itch.io/mousecatcher
 
 BY Ahmed , Abdallah , Magdy
