@@ -1,4 +1,5 @@
-# MouseCatcher
+<img width="1632" height="208" alt="mousecatcher_logo" src="https://github.com/user-attachments/assets/d0a88c0d-9e20-496e-8d64-96d10ad75637" />
+
 
 A simple 2D platformer game where your mission is to explore the level, avoid obstacles, and find the **special Blue Cheese** to win!
 
